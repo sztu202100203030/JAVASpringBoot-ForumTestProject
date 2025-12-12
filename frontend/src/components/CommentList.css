@@ -1,0 +1,10 @@
+.comment-list {
+  margin-top: 20px;
+}
+
+.empty-comments {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+

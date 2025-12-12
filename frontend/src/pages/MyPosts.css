@@ -1,0 +1,57 @@
+.post-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.post-item {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.post-item:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.post-item h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.post-meta {
+  color: #999;
+  font-size: 14px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  background: white;
+  border-radius: 8px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-form {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+}
+
